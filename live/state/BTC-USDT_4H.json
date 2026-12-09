@@ -1,16 +1,16 @@
 {
-  "balance": 9301.409523484399,
+  "balance": 8624.888126145594,
   "initial_balance": 10000.0,
   "position": {
-    "direction": -1,
-    "entry_price": 47425.9,
-    "entry_time": "2026-12-07 20:00:00+00:00",
-    "atr_at_entry": 1850.6448689926594,
-    "stop_price": 51127.18973798532,
-    "target_price": 41873.96539302202,
-    "trailing_extreme": 46201.3
+    "direction": 1,
+    "entry_price": 50578.2,
+    "entry_time": "2026-12-09 12:00:00+00:00",
+    "atr_at_entry": 1572.1300160541903,
+    "stop_price": 47433.939967891616,
+    "target_price": 55294.590048162565,
+    "trailing_extreme": 51100.1
   },
-  "last_processed_ts": "2026-12-09 00:00:00+00:00",
+  "last_processed_ts": "2026-12-09 16:00:00+00:00",
   "trades": [
     {
       "direction": "long",
@@ -554,6 +554,19 @@
       "exit_reason": "trailing_stop",
       "pnl_pct": -2.76822516488745,
       "pnl_usdt": -264.81462418533374,
+      "result": "LOSS",
+      "symbol": "BTC-USDT",
+      "timeframe": "4H"
+    },
+    {
+      "direction": "short",
+      "entry_time": "2026-12-07 20:00:00+00:00",
+      "exit_time": "2026-12-09 12:00:00+00:00",
+      "entry_price": 47425.9,
+      "exit_price": 50827.91217248165,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -7.273321270617206,
+      "pnl_usdt": -676.5213973388054,
       "result": "LOSS",
       "symbol": "BTC-USDT",
       "timeframe": "4H"
@@ -2639,8 +2652,24 @@
     {
       "t": "2026-12-09 00:00:00+00:00",
       "equity": 9301.409523484399
+    },
+    {
+      "t": "2026-12-09 04:00:00+00:00",
+      "equity": 9301.409523484399
+    },
+    {
+      "t": "2026-12-09 08:00:00+00:00",
+      "equity": 9301.409523484399
+    },
+    {
+      "t": "2026-12-09 12:00:00+00:00",
+      "equity": 8624.888126145594
+    },
+    {
+      "t": "2026-12-09 16:00:00+00:00",
+      "equity": 8624.888126145594
     }
   ],
-  "last_price": 47442.0,
-  "updated_at": "2026-12-09T07:58:01.552417+00:00"
+  "last_price": 49927.0,
+  "updated_at": "2026-12-09T23:17:22.067219+00:00"
 }
