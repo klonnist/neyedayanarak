@@ -1,41 +1,29 @@
 {
-  "generated_at": "2026-12-22T20:58:27.031883+00:00",
+  "generated_at": "2026-12-23T01:12:16.422004+00:00",
   "disclaimer": "Sanal (paper) hesap simulasyonudur; gercek para/borsa hesabi kullanilmaz. Yatirim tavsiyesi degildir.",
   "profiles": [
     {
       "id": "BTC-USDT_1H",
       "symbol": "BTC-USDT",
       "timeframe": "1H",
-      "balance": 10238.97,
+      "balance": 10078.35,
       "initial_balance": 10000.0,
-      "total_pnl": 238.97,
-      "total_pnl_pct": 2.39,
-      "win_rate_pct": 37.1,
-      "num_trades": 170,
-      "open_position": null,
-      "last_price": 45443.6,
-      "updated_at": "2026-12-22T20:58:12.137804+00:00",
+      "total_pnl": 78.35,
+      "total_pnl_pct": 0.784,
+      "win_rate_pct": 37.0,
+      "num_trades": 173,
+      "open_position": {
+        "direction": -1,
+        "entry_price": 48034.8,
+        "entry_time": "2026-12-22 23:00:00+00:00",
+        "atr_at_entry": 650.1729855785132,
+        "stop_price": 49335.14597115703,
+        "target_price": 46084.28104326446,
+        "trailing_extreme": 47343.3
+      },
+      "last_price": 47495.4,
+      "updated_at": "2026-12-23T01:12:03.584470+00:00",
       "equity_curve": [
-        {
-          "t": "2026-12-10 08:00:00+00:00",
-          "equity": 10138.253822383665
-        },
-        {
-          "t": "2026-12-10 09:00:00+00:00",
-          "equity": 10138.253822383665
-        },
-        {
-          "t": "2026-12-10 10:00:00+00:00",
-          "equity": 10138.253822383665
-        },
-        {
-          "t": "2026-12-10 11:00:00+00:00",
-          "equity": 10138.253822383665
-        },
-        {
-          "t": "2026-12-10 12:00:00+00:00",
-          "equity": 10138.253822383665
-        },
         {
           "t": "2026-12-10 13:00:00+00:00",
           "equity": 10138.253822383665
@@ -1215,6 +1203,26 @@
         {
           "t": "2026-12-22 19:00:00+00:00",
           "equity": 10238.970273253452
+        },
+        {
+          "t": "2026-12-22 20:00:00+00:00",
+          "equity": 10238.970273253452
+        },
+        {
+          "t": "2026-12-22 21:00:00+00:00",
+          "equity": 10218.342298143367
+        },
+        {
+          "t": "2026-12-22 22:00:00+00:00",
+          "equity": 10243.862563571885
+        },
+        {
+          "t": "2026-12-22 23:00:00+00:00",
+          "equity": 10078.35101757953
+        },
+        {
+          "t": "2026-12-23 00:00:00+00:00",
+          "equity": 10078.35101757953
         }
       ]
     },
@@ -1228,14 +1236,18 @@
       "total_pnl_pct": -20.851,
       "win_rate_pct": 31.9,
       "num_trades": 47,
-      "open_position": null,
-      "last_price": 45443.6,
-      "updated_at": "2026-12-22T20:58:17.219059+00:00",
+      "open_position": {
+        "direction": 1,
+        "entry_price": 48034.8,
+        "entry_time": "2026-12-22 20:00:00+00:00",
+        "atr_at_entry": 1129.0846554718435,
+        "stop_price": 45776.630689056314,
+        "target_price": 51422.05396641554,
+        "trailing_extreme": 49599.9
+      },
+      "last_price": 48034.8,
+      "updated_at": "2026-12-23T01:12:07.794148+00:00",
       "equity_curve": [
-        {
-          "t": "2026-11-02 20:00:00+00:00",
-          "equity": 8720.101163938469
-        },
         {
           "t": "2026-11-03 00:00:00+00:00",
           "equity": 8720.101163938469
@@ -2431,6 +2443,10 @@
         {
           "t": "2026-12-22 16:00:00+00:00",
           "equity": 7914.873874305278
+        },
+        {
+          "t": "2026-12-22 20:00:00+00:00",
+          "equity": 7914.873874305278
         }
       ]
     },
@@ -2438,36 +2454,16 @@
       "id": "ETH-USDT_1H",
       "symbol": "ETH-USDT",
       "timeframe": "1H",
-      "balance": 7794.93,
+      "balance": 7886.8,
       "initial_balance": 10000.0,
-      "total_pnl": -2205.07,
-      "total_pnl_pct": -22.051,
-      "win_rate_pct": 34.7,
-      "num_trades": 170,
+      "total_pnl": -2113.2,
+      "total_pnl_pct": -21.132,
+      "win_rate_pct": 34.9,
+      "num_trades": 172,
       "open_position": null,
-      "last_price": 1483.16,
-      "updated_at": "2026-12-22T20:58:22.094265+00:00",
+      "last_price": 1528.74,
+      "updated_at": "2026-12-23T01:12:12.112269+00:00",
       "equity_curve": [
-        {
-          "t": "2026-12-10 08:00:00+00:00",
-          "equity": 7785.247120412002
-        },
-        {
-          "t": "2026-12-10 09:00:00+00:00",
-          "equity": 7785.247120412002
-        },
-        {
-          "t": "2026-12-10 10:00:00+00:00",
-          "equity": 7785.247120412002
-        },
-        {
-          "t": "2026-12-10 11:00:00+00:00",
-          "equity": 7785.247120412002
-        },
-        {
-          "t": "2026-12-10 12:00:00+00:00",
-          "equity": 7785.247120412002
-        },
         {
           "t": "2026-12-10 13:00:00+00:00",
           "equity": 7785.247120412002
@@ -3647,6 +3643,26 @@
         {
           "t": "2026-12-22 19:00:00+00:00",
           "equity": 7794.934146384267
+        },
+        {
+          "t": "2026-12-22 20:00:00+00:00",
+          "equity": 7794.934146384267
+        },
+        {
+          "t": "2026-12-22 21:00:00+00:00",
+          "equity": 7794.934146384267
+        },
+        {
+          "t": "2026-12-22 22:00:00+00:00",
+          "equity": 8065.860600044983
+        },
+        {
+          "t": "2026-12-22 23:00:00+00:00",
+          "equity": 8065.860600044983
+        },
+        {
+          "t": "2026-12-23 00:00:00+00:00",
+          "equity": 7886.796855358781
         }
       ]
     },
@@ -3654,28 +3670,16 @@
       "id": "ETH-USDT_4H",
       "symbol": "ETH-USDT",
       "timeframe": "4H",
-      "balance": 7914.8,
+      "balance": 7500.93,
       "initial_balance": 10000.0,
-      "total_pnl": -2085.2,
-      "total_pnl_pct": -20.852,
-      "win_rate_pct": 33.3,
-      "num_trades": 39,
-      "open_position": {
-        "direction": -1,
-        "entry_price": 1453.01,
-        "entry_time": "2026-12-22 04:00:00+00:00",
-        "atr_at_entry": 37.263062435865514,
-        "stop_price": 1527.536124871731,
-        "target_price": 1341.2208126924033,
-        "trailing_extreme": 1446.2
-      },
-      "last_price": 1483.16,
-      "updated_at": "2026-12-22T20:58:27.028472+00:00",
+      "total_pnl": -2499.07,
+      "total_pnl_pct": -24.991,
+      "win_rate_pct": 32.5,
+      "num_trades": 40,
+      "open_position": null,
+      "last_price": 1546.83,
+      "updated_at": "2026-12-23T01:12:16.419634+00:00",
       "equity_curve": [
-        {
-          "t": "2026-11-02 20:00:00+00:00",
-          "equity": 8161.608874016576
-        },
         {
           "t": "2026-11-03 00:00:00+00:00",
           "equity": 8161.608874016576
@@ -4871,11 +4875,93 @@
         {
           "t": "2026-12-22 16:00:00+00:00",
           "equity": 7914.800729966737
+        },
+        {
+          "t": "2026-12-22 20:00:00+00:00",
+          "equity": 7500.9290345585705
         }
       ]
     }
   ],
   "recent_trades": [
+    {
+      "direction": "long",
+      "entry_time": "2026-12-22 22:00:00+00:00",
+      "exit_time": "2026-12-23 00:00:00+00:00",
+      "entry_price": 1566.33,
+      "exit_price": 1533.1234856474985,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -2.2200203247400907,
+      "pnl_usdt": -179.06374468620197,
+      "result": "LOSS",
+      "symbol": "ETH-USDT",
+      "timeframe": "1H"
+    },
+    {
+      "direction": "long",
+      "entry_time": "2026-12-22 22:00:00+00:00",
+      "exit_time": "2026-12-22 23:00:00+00:00",
+      "entry_price": 48754.9,
+      "exit_price": 48015.91503882708,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -1.6157142383081968,
+      "pnl_usdt": -165.5115459923545,
+      "result": "LOSS",
+      "symbol": "BTC-USDT",
+      "timeframe": "1H"
+    },
+    {
+      "direction": "long",
+      "entry_time": "2026-12-22 21:00:00+00:00",
+      "exit_time": "2026-12-22 22:00:00+00:00",
+      "entry_price": 48041.2,
+      "exit_price": 48209.22388796762,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": 0.2497495648893567,
+      "pnl_usdt": 25.52026542851854,
+      "result": "WIN",
+      "symbol": "BTC-USDT",
+      "timeframe": "1H"
+    },
+    {
+      "direction": "long",
+      "entry_time": "2026-12-22 20:00:00+00:00",
+      "exit_time": "2026-12-22 22:00:00+00:00",
+      "entry_price": 1525.51,
+      "exit_price": 1580.0572554775642,
+      "exit_reason": "take_profit",
+      "pnl_pct": 3.4756734126662026,
+      "pnl_usdt": 270.9264536607161,
+      "result": "WIN",
+      "symbol": "ETH-USDT",
+      "timeframe": "1H"
+    },
+    {
+      "direction": "long",
+      "entry_time": "2026-12-22 20:00:00+00:00",
+      "exit_time": "2026-12-22 21:00:00+00:00",
+      "entry_price": 47057.8,
+      "exit_price": 47010.052648580524,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -0.20146532863729574,
+      "pnl_usdt": -20.627975110084662,
+      "result": "LOSS",
+      "symbol": "BTC-USDT",
+      "timeframe": "1H"
+    },
+    {
+      "direction": "short",
+      "entry_time": "2026-12-22 04:00:00+00:00",
+      "exit_time": "2026-12-22 20:00:00+00:00",
+      "entry_price": 1453.01,
+      "exit_price": 1527.536124871731,
+      "exit_reason": "stop_loss",
+      "pnl_pct": -5.229085475786899,
+      "pnl_usdt": -413.8716954081665,
+      "result": "LOSS",
+      "symbol": "ETH-USDT",
+      "timeframe": "4H"
+    },
     {
       "direction": "short",
       "entry_time": "2026-12-22 06:00:00+00:00",
