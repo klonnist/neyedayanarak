@@ -1,16 +1,8 @@
 {
-  "balance": 7142.735096205783,
+  "balance": 6905.837733077093,
   "initial_balance": 10000.0,
-  "position": {
-    "direction": 1,
-    "entry_price": 51128.0,
-    "entry_time": "2026-12-31 00:00:00+00:00",
-    "atr_at_entry": 896.8773389927219,
-    "stop_price": 49334.245322014554,
-    "target_price": 53818.63201697817,
-    "trailing_extreme": 51725.6
-  },
-  "last_processed_ts": "2026-12-31 12:00:00+00:00",
+  "position": null,
+  "last_processed_ts": "2026-12-31 16:00:00+00:00",
   "trades": [
     {
       "direction": "long",
@@ -658,6 +650,19 @@
       "exit_reason": "stop_loss",
       "pnl_pct": -3.16555112546254,
       "pnl_usdt": -233.49844384378412,
+      "result": "LOSS",
+      "symbol": "BTC-USDT",
+      "timeframe": "4H"
+    },
+    {
+      "direction": "long",
+      "entry_time": "2026-12-31 00:00:00+00:00",
+      "exit_time": "2026-12-31 16:00:00+00:00",
+      "entry_price": 51128.0,
+      "exit_price": 49483.40665251819,
+      "exit_reason": "trailing_stop",
+      "pnl_pct": -3.31661975332852,
+      "pnl_usdt": -236.8973631286899,
       "result": "LOSS",
       "symbol": "BTC-USDT",
       "timeframe": "4H"
@@ -3283,8 +3288,12 @@
     {
       "t": "2026-12-31 12:00:00+00:00",
       "equity": 7142.735096205783
+    },
+    {
+      "t": "2026-12-31 16:00:00+00:00",
+      "equity": 6905.837733077093
     }
   ],
-  "last_price": 49646.5,
-  "updated_at": "2026-12-31T17:14:44.690612+00:00"
+  "last_price": 49341.9,
+  "updated_at": "2026-12-31T22:41:51.098849+00:00"
 }
